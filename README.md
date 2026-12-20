@@ -18,7 +18,7 @@
 
 <br/><br/>
 
-**ĐẶNG VŨ · SWEEP**
+**ĐẶNG VŨ **
 
 <sub>Build with curiosity · Automate with purpose · Improve every day</sub>
 
@@ -43,7 +43,7 @@ const sweep = {
   name: "Đặng Vũ",
   alias: "SWEEP",
   interests: ["Web", "Python", "Automation", "AI"],
-  tools: ["JavaScript", "TypeScript", "Python", "Cloudflare"],
+  tools: ["JavaScript", "TypeScript", "Python"],
   mindset: "Learn → Build → Improve"
 };
 ```
@@ -150,6 +150,6 @@ const sweep = {
 
 **<code>THANKS FOR STOPPING BY</code>**
 
-<sub>Đặng Vũ / SWEEP · Made with curiosity and green pixels.</sub>
+<sub>Đặng Vũ </sub>
 
 </div>
