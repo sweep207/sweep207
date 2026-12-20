@@ -1,23 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
 <defs>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#163528" stroke-width="1"/></pattern>
- <linearGradient id="glow" x1="0" x2="1"><stop stop-color="#27d98a"/><stop offset="1" stop-color="#a3ffcb"/></linearGradient>
- <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#163b2c" stroke-width="1"/></pattern>
+ <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16a765"/><stop offset=".55" stop-color="#42f5a1"/><stop offset="1" stop-color="#b5ffd8"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#24e68a" stop-opacity=".3"/><stop offset="1" stop-color="#24e68a" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
 </defs>
-<rect width="1200" height="330" rx="18" fill="#07130f"/>
-<rect width="1200" height="330" rx="18" fill="url(#grid)"/>
-<circle cx="180" cy="160" r="105" fill="#27d98a" opacity=".12" filter="url(#blur)"/>
-<g fill="#27d98a" opacity=".85">
- <rect x="72" y="86" width="24" height="24"/><rect x="96" y="62" width="24" height="24"/><rect x="120" y="86" width="24" height="24"/><rect x="144" y="62" width="24" height="24"/><rect x="168" y="86" width="24" height="24"/>
- <rect x="72" y="110" width="24" height="24"/><rect x="168" y="110" width="24" height="24"/><rect x="72" y="134" width="24" height="24"/><rect x="168" y="134" width="24" height="24"/>
- <rect x="96" y="158" width="24" height="24"/><rect x="144" y="158" width="24" height="24"/><rect x="120" y="182" width="24" height="24"/>
- <rect x="96" y="206" width="24" height="24"/><rect x="144" y="206" width="24" height="24"/>
+<rect width="1200" height="360" rx="22" fill="#06120d"/>
+<rect width="1200" height="360" rx="22" fill="url(#grid)"/>
+<ellipse cx="190" cy="175" rx="180" ry="150" fill="url(#halo)"/>
+<g fill="#27df91">
+ <rect x="76" y="94" width="26" height="26"><animate attributeName="opacity" values=".55;1;.55" dur="2.8s" repeatCount="indefinite"/></rect>
+ <rect x="102" y="68" width="26" height="26"/><rect x="154" y="68" width="26" height="26"/>
+ <rect x="180" y="94" width="26" height="26"/><rect x="76" y="120" width="26" height="52"/>
+ <rect x="180" y="120" width="26" height="52"/><rect x="102" y="172" width="26" height="26"/>
+ <rect x="154" y="172" width="26" height="26"/><rect x="128" y="198" width="26" height="26"/>
+ <rect x="102" y="224" width="26" height="26"/><rect x="154" y="224" width="26" height="26"/>
 </g>
-<g fill="#a3ffcb" opacity=".45"><rect x="216" y="62" width="12" height="12"/><rect x="240" y="110" width="12" height="12"/><rect x="48" y="206" width="12" height="12"/><rect x="204" y="230" width="12" height="12"/></g>
-<text x="330" y="145" fill="#f4f7fb" font-family="monospace" font-size="76" font-weight="800" letter-spacing="8">SWEEP</text>
-<text x="335" y="190" fill="#5bf0a8" font-family="monospace" font-size="20" letter-spacing="4">BUILD • AUTOMATE • EXPLORE</text>
-<text x="335" y="232" fill="#9bbcaf" font-family="monospace" font-size="17">Developer / Web • Bots • AI • Tools</text>
-<g fill="#27d98a"><rect x="1060" y="72" width="12" height="12"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></rect><rect x="1084" y="96" width="12" height="12"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></rect><rect x="1108" y="72" width="12" height="12"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" repeatCount="indefinite"/></rect><rect x="1132" y="120" width="12" height="12"><animate attributeName="opacity" values="1;.2;1" dur="2.5s" repeatCount="indefinite"/></rect></g>
-<path d="M330 258H1128" stroke="#234b38"/><rect x="330" y="257" width="170" height="2" fill="url(#glow)"/>
-<text x="335" y="290" fill="#6e9c83" font-family="monospace" font-size="12">GITHUB.COM/SWEEP207</text>
+<g fill="#a5ffd0" opacity=".65">
+ <rect x="48" y="210" width="12" height="12"><animate attributeName="opacity" values=".1;.9;.1" dur="2s" repeatCount="indefinite"/></rect>
+ <rect x="226" y="80" width="10" height="10"><animate attributeName="opacity" values=".9;.15;.9" dur="1.7s" repeatCount="indefinite"/></rect>
+ <rect x="244" y="238" width="14" height="14"><animate attributeName="opacity" values=".15;1;.15" dur="2.4s" repeatCount="indefinite"/></rect>
+</g>
+<text x="330" y="142" fill="#edfff5" font-family="monospace" font-size="78" font-weight="800" letter-spacing="10">SWEEP</text>
+<text x="336" y="190" fill="#45efa3" font-family="monospace" font-size="20" letter-spacing="4">BUILD  •  AUTOMATE  •  EXPLORE</text>
+<text x="336" y="232" fill="#a2cbb5" font-family="monospace" font-size="18">ĐẶNG VŨ  /  WEB • BOTS • AI • TOOLS</text>
+<path d="M336 266H1128" stroke="#204b36" stroke-width="2"/>
+<rect x="336" y="264" width="190" height="4" rx="2" fill="url(#green)"><animate attributeName="width" values="110;560;110" dur="5s" repeatCount="indefinite"/></rect>
+<g fill="#40e99b">
+ <rect x="1040" y="80" width="14" height="14"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></rect>
+ <rect x="1080" y="118" width="14" height="14"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></rect>
+ <rect x="1120" y="80" width="14" height="14"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" repeatCount="indefinite"/></rect>
+ <rect x="1150" y="158" width="10" height="10"><animate attributeName="opacity" values="1;.2;1" dur="2.5s" repeatCount="indefinite"/></rect>
+</g>
+<text x="338" y="310" fill="#79a88f" font-family="monospace" font-size="13">GITHUB.COM/SWEEP207  ·  ALWAYS BUILDING</text>
 </svg>
