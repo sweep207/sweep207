@@ -92,7 +92,8 @@ const sweep = {
 
 </div>
 
-<sub>Featured projects include both web/HTML builds and Python automation tools. Language stats below summarize code across repositories, not only the featured cards.</sub>\n\n## 📊 GitHub analytics
+<sub>Featured projects include both web/HTML builds and Python automation tools. Language stats below summarize code across repositories, not only the featured cards.</sub>\n\n
+## 📊 GitHub analytics
 
 <div align="center">
 
