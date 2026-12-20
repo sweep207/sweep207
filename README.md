@@ -1,89 +1,109 @@
-<!-- PIXEL PROFILE / SWEEP207 -->
+<!-- SWEEP / animated GitHub profile -->
 <div align="center">
 
-<img src="assets/sweep-pixel.svg" width="100%" alt="SWEEP — Build, Automate, Explore"/>
+<img src="assets/sweep-pixel.svg" width="100%" alt="SWEEP pixel banner"/>
+
+<a href="https://github.com/sweep207">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=850&color=FF6B8A&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+%C4%90%E1%BA%B7ng+V%C5%A9+%7C+SWEEP;Web+Developer+%C2%B7+Automation+Builder;Turning+ideas+into+useful+projects;Build.+Break.+Learn.+Repeat." alt="Animated introduction"/>
+</a>
 
 <br/>
 
-<a href="https://github.com/sweep207"><img src="https://img.shields.io/badge/GitHub-sweep207-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://uplocket.xyz"><img src="https://img.shields.io/badge/Website-uplocket.xyz-ff3158?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
-<img src="https://komarev.com/ghpvc/?username=sweep207&style=for-the-badge&color=ff3158&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://github.com/sweep207"><img src="https://img.shields.io/badge/GitHub-@sweep207-161b22?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://uplocket.xyz"><img src="https://img.shields.io/badge/Website-uplocket.xyz-ff5277?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+<img src="https://komarev.com/ghpvc/?username=sweep207&style=for-the-badge&color=ff5277&label=PROFILE+VIEWS"/>
 
-### `> Hello, world! I'm SWEEP_`
-**Building useful things on the web, automating workflows, and experimenting with AI.**
+<br/><br/>
 
-[Projects](#-featured-projects) · [Tech stack](#-tech-stack) · [GitHub stats](#-github-stats)
+<em>Building useful things on the web, automating workflows, and exploring AI.</em>
 
 </div>
 
 ---
 
-## `01 / ABOUT`
+## <img src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif" width="26"/> About me
 
-- 🧩 Interested in **web development, automation, bots, and AI tools**.
-- 🛠️ Building practical projects and learning by shipping.
-- 🌱 Exploring **JavaScript, TypeScript, Python, HTML/CSS**.
-- ⚡ Motto: *Keep building. Keep improving.*
+```yaml
+name: Đặng Vũ
+alias: SWEEP
+focus:
+  - Web development
+  - Automation & Telegram bots
+  - AI-powered tools
+currently_exploring: JavaScript, TypeScript, Python, Cloudflare
+motto: "Keep building. Keep improving."
+```
 
-## `02 / FEATURED PROJECTS`
+## ✦ Featured projects
 
 <div align="center">
 
-| Project | What it does | |
-|:--|:--|:--:|
-| **[Evil Hunter Wiki](https://github.com/sweep207/evil-hunter-wiki)** | Community wiki and game knowledge hub for Evil Hunter Tycoon. | 📚 |
-| **[Kho IPA](https://github.com/sweep207/khoipa)** | IPA resource collection and Telegram automation experiments. | 📦 |
-| **[Profile Easy](https://github.com/sweep207/Profile-easy)** | Lightweight web utility and banking information interface. | 🌐 |
-| **[Bot Locket](https://github.com/sweep207/Botlocket)** | Python bot project in the Locket tool ecosystem. | 🤖 |
-| **[Locket DNS](https://github.com/sweep207/Locket-DNS)** | DNS configuration project for the Locket ecosystem. | ⚙️ |
+<a href="https://github.com/sweep207/evil-hunter-wiki">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sweep207&repo=evil-hunter-wiki&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF7897&icon_color=FF7897" />
+</a>
+<a href="https://github.com/sweep207/khoipa">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sweep207&repo=khoipa&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF7897&icon_color=FF7897" />
+</a>
+<a href="https://github.com/sweep207/Profile-easy">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sweep207&repo=Profile-easy&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF7897&icon_color=FF7897" />
+</a>
+<a href="https://github.com/sweep207/Botlocket">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sweep207&repo=Botlocket&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF7897&icon_color=FF7897" />
+</a>
 
 </div>
 
 <details>
-<summary><b>More experiments & archived builds</b></summary>
+<summary><b>More experiments & side projects</b></summary>
 <br/>
 
-A collection of smaller experiments across Telegram bots, web utilities, browser projects, and mini-games:
-
-- [Project Telegram](https://github.com/sweep207/project-tele) · [Bot Telegram](https://github.com/sweep207/bot-tele)
+- [Locket DNS](https://github.com/sweep207/Locket-DNS) · [Project Telegram](https://github.com/sweep207/project-tele) · [Bot Telegram](https://github.com/sweep207/bot-tele)
 - [Proxy Scraper Checker](https://github.com/sweep207/Proxy-Scraper-checker)
 - [Caro](https://github.com/sweep207/Caro) · [Flappy Bird](https://github.com/sweep207/Flappy-Bird) · [LoveQuiz](https://github.com/sweep207/LoveQuiz)
 
 </details>
 
-## `03 / TECH STACK`
+## ⚡ Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,cloudflare,github,git,vscode&theme=dark" alt="Tech stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,cloudflare,git,github,vscode&theme=dark&perline=10" alt="Technology stack"/>
 
 </div>
 
-## `04 / GITHUB STATS`
+## 📊 GitHub dashboard
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sweep207&show_icons=true&hide_border=true&bg_color=080d14&title_color=ff657d&icon_color=ff8a5b&text_color=c9d1d9&rank_icon=github" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sweep207&layout=compact&hide_border=true&bg_color=080d14&title_color=ff657d&text_color=c9d1d9" alt="Top languages"/>
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=sweep207&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0D1117&title_color=FF7897&icon_color=FF7897&text_color=C9D1D9" alt="GitHub statistics"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sweep207&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=FF7897&text_color=C9D1D9" alt="Most used languages"/>
+
+<br/>
+
+<img width="90%" src="https://streak-stats.demolab.com?user=sweep207&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=FF7897&fire=FF7897&currStreakLabel=FF7897" alt="Contribution streak"/>
+
+<br/>
+
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=sweep207&bg_color=0D1117&color=C9D1D9&line=FF7897&point=FFFFFF&area=true&area_color=FF7897&hide_border=true" alt="Contribution activity graph"/>
+
 </div>
 
-<div align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=sweep207&hide_border=true&background=080d14&ring=ff3158&fire=ff8a5b&currStreakLabel=ff657d&sideLabels=c9d1d9&dates=8492a6" alt="GitHub streak"/>
-</div>
-
-## `05 / CONTRIBUTION GRID`
+## 🏆 Achievements
 
 <div align="center">
-  <img width="95%" src="https://ghchart.rshah.org/ff3158/sweep207" alt="SWEEP contribution graph"/>
+
+<img width="90%" src="https://github-profile-trophy.vercel.app/?username=sweep207&theme=onestar&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub trophies"/>
+
 </div>
 
 ---
 
 <div align="center">
 
-**`[ SYSTEM STATUS: BUILDING ]`**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:FF5277,50:9B5DE5,100:0D1117&fontColor=FFFFFF" width="100%" alt="Animated gradient footer"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff3158,100:080d14&height=90&section=footer" width="100%" alt="Footer"/>
+**[ SYSTEM STATUS: BUILDING ]**
 
-<sub>Designed in pixels · Powered by curiosity · © SWEEP</sub>
+<sub>Designed with pixels & curiosity · Đặng Vũ / SWEEP</sub>
 
 </div>
