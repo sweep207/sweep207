@@ -1,23 +1,23 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
 <defs>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#202b38" stroke-width="1"/></pattern>
- <linearGradient id="glow" x1="0" x2="1"><stop stop-color="#ff3158"/><stop offset="1" stop-color="#ff8a5b"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#163528" stroke-width="1"/></pattern>
+ <linearGradient id="glow" x1="0" x2="1"><stop stop-color="#27d98a"/><stop offset="1" stop-color="#a3ffcb"/></linearGradient>
  <filter id="blur"><feGaussianBlur stdDeviation="16"/></filter>
 </defs>
-<rect width="1200" height="330" rx="18" fill="#080d14"/>
+<rect width="1200" height="330" rx="18" fill="#07130f"/>
 <rect width="1200" height="330" rx="18" fill="url(#grid)"/>
-<circle cx="180" cy="160" r="105" fill="#ff3158" opacity=".12" filter="url(#blur)"/>
-<g fill="#ff3158" opacity=".85">
+<circle cx="180" cy="160" r="105" fill="#27d98a" opacity=".12" filter="url(#blur)"/>
+<g fill="#27d98a" opacity=".85">
  <rect x="72" y="86" width="24" height="24"/><rect x="96" y="62" width="24" height="24"/><rect x="120" y="86" width="24" height="24"/><rect x="144" y="62" width="24" height="24"/><rect x="168" y="86" width="24" height="24"/>
  <rect x="72" y="110" width="24" height="24"/><rect x="168" y="110" width="24" height="24"/><rect x="72" y="134" width="24" height="24"/><rect x="168" y="134" width="24" height="24"/>
  <rect x="96" y="158" width="24" height="24"/><rect x="144" y="158" width="24" height="24"/><rect x="120" y="182" width="24" height="24"/>
  <rect x="96" y="206" width="24" height="24"/><rect x="144" y="206" width="24" height="24"/>
 </g>
-<g fill="#ff8a5b" opacity=".45"><rect x="216" y="62" width="12" height="12"/><rect x="240" y="110" width="12" height="12"/><rect x="48" y="206" width="12" height="12"/><rect x="204" y="230" width="12" height="12"/></g>
+<g fill="#a3ffcb" opacity=".45"><rect x="216" y="62" width="12" height="12"/><rect x="240" y="110" width="12" height="12"/><rect x="48" y="206" width="12" height="12"/><rect x="204" y="230" width="12" height="12"/></g>
 <text x="330" y="145" fill="#f4f7fb" font-family="monospace" font-size="76" font-weight="800" letter-spacing="8">SWEEP</text>
-<text x="335" y="190" fill="#ff657d" font-family="monospace" font-size="20" letter-spacing="4">BUILD • AUTOMATE • EXPLORE</text>
-<text x="335" y="232" fill="#9aa9ba" font-family="monospace" font-size="17">Developer / Web • Bots • AI • Tools</text>
-<g fill="#ff3158"><rect x="1060" y="72" width="12" height="12"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></rect><rect x="1084" y="96" width="12" height="12"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></rect><rect x="1108" y="72" width="12" height="12"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" repeatCount="indefinite"/></rect><rect x="1132" y="120" width="12" height="12"><animate attributeName="opacity" values="1;.2;1" dur="2.5s" repeatCount="indefinite"/></rect></g>
-<path d="M330 258H1128" stroke="#273444"/><rect x="330" y="257" width="170" height="2" fill="url(#glow)"/>
-<text x="335" y="290" fill="#657487" font-family="monospace" font-size="12">GITHUB.COM/SWEEP207</text>
+<text x="335" y="190" fill="#5bf0a8" font-family="monospace" font-size="20" letter-spacing="4">BUILD • AUTOMATE • EXPLORE</text>
+<text x="335" y="232" fill="#9bbcaf" font-family="monospace" font-size="17">Developer / Web • Bots • AI • Tools</text>
+<g fill="#27d98a"><rect x="1060" y="72" width="12" height="12"><animate attributeName="opacity" values=".2;1;.2" dur="1.8s" repeatCount="indefinite"/></rect><rect x="1084" y="96" width="12" height="12"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" repeatCount="indefinite"/></rect><rect x="1108" y="72" width="12" height="12"><animate attributeName="opacity" values=".2;1;.2" dur="1.4s" repeatCount="indefinite"/></rect><rect x="1132" y="120" width="12" height="12"><animate attributeName="opacity" values="1;.2;1" dur="2.5s" repeatCount="indefinite"/></rect></g>
+<path d="M330 258H1128" stroke="#234b38"/><rect x="330" y="257" width="170" height="2" fill="url(#glow)"/>
+<text x="335" y="290" fill="#6e9c83" font-family="monospace" font-size="12">GITHUB.COM/SWEEP207</text>
 </svg>
