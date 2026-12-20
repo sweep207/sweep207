@@ -26,7 +26,7 @@
 
 ---
 
-## 🟢 01 / About me
+## 🟢 About me
 
 <div align="center">
 
@@ -48,7 +48,7 @@ const sweep = {
 };
 ```
 
-## 🚀 02 / Selected projects
+## 🚀 Selected projects
 
 <div align="center">
 
@@ -95,7 +95,7 @@ const sweep = {
 
 </details>
 
-## 🧰 03 / Tech stack
+## 🧰 Tech stack
 
 <div align="center">
 
@@ -103,7 +103,7 @@ const sweep = {
 
 </div>
 
-## 📊 04 / GitHub dashboard
+## 📊 GitHub dashboard
 
 <div align="center">
 
@@ -118,13 +118,13 @@ const sweep = {
 
 <sub>Language percentages are calculated from GitHub repository code; they are not a ranking of the featured projects.</sub>
 
-## 🖥️ 05 / Developer mode
+## 🖥️ Developer mode
 
 <div align="center">
 
 ```text
 ┌─ SWEEP@GITHUB ──────────────────────────────┐
-│                                             │
+│                                      │
 │  $ explore --focus                          │
 │  > web development                          │
 │  > python automation                        │
@@ -138,7 +138,7 @@ const sweep = {
 └─────────────────────────────────────────────┘
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=900&color=42F5A1&center=true&vCenter=true&width=600&lines=%24+git+commit+-m+%22keep+improving%22;%24+ship+ 작은+things;%24+repeat+%E2%9C%93" alt="Animated terminal prompt"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2600&pause=900&color=42F5A1&center=true&vCenter=true&width=600&lines=%24+git+commit+-m+%22keep+improving%22;%24+ship+small+things;%24+repeat+%E2%9C%93" alt="Animated terminal prompt"/>
 
 </div>
 
