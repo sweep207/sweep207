@@ -95,7 +95,7 @@ const sweep = {
 
 <br/><br/>
 
-<img width="88%" src="https://streak-stats.demolab.com?user=sweep207&hide_border=true&background=07130F&ring=42F5A1&fire=42F5A1&currStreakLabel=42F5A1&sideLabels=C8E8D7&dates=78A990" alt="Contribution streak"/>
+<img width="88%" src="https://streak-stats.demolab.com?user=sweep207&hide_border=true&background=07130F&stroke=1B4D36&ring=42F5A1&fire=42F5A1&currStreakNum=42F5A1&sideNums=42F5A1&currStreakLabel=42F5A1&sideLabels=C8E8D7&dates=8DB9A2" alt="Contribution streak"/>
 
 </div>
 
