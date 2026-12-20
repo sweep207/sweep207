@@ -58,6 +58,12 @@ const sweep = {
 <a href="https://github.com/sweep207/Botlocket">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=sweep207&repo=Botlocket&theme=transparent&hide_border=true&bg_color=07130F&title_color=42F5A1&icon_color=42F5A1&text_color=C8E8D7" />
 </a>
+<a href="https://github.com/sweep207/Proxy-Scraper-checker">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sweep207&repo=Proxy-Scraper-checker&theme=transparent&hide_border=true&bg_color=07130F&title_color=42F5A1&icon_color=42F5A1&text_color=C8E8D7" />
+</a>
+<a href="https://github.com/sweep207/bot-tele">
+  <img src="https://img.shields.io/badge/PYTHON-bot--tele-123C2B?style=for-the-badge&logo=python&logoColor=42F5A1" />
+</a>
 
 </div>
 
@@ -86,7 +92,7 @@ const sweep = {
 
 </div>
 
-## 📊 GitHub analytics
+<sub>Featured projects include both web/HTML builds and Python automation tools. Language stats below summarize code across repositories, not only the featured cards.</sub>\n\n## 📊 GitHub analytics
 
 <div align="center">
 
